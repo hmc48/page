@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chic Portfolio - IndexM Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #1a1a1a; /* シックな暗い背景 */
+            color: #e5e5e5;
+        }
+        .serif {
+            font-family: 'Noto Serif JP', serif;
+        }
+        .gold-accent {
+            color: #c5a059; /* 上品なゴールド */
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-color: #c5a059;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="p-6 flex justify-between items-center border-b border-gray-800">
+        <div class="text-xl font-bold tracking-widest serif uppercase gold-accent">IndexM</div>
+        <div class="space-x-8 text-sm uppercase tracking-widest">
+            <a href="#" class="hover:text-white transition">Home</a>
+            <a href="#" class="hover:text-white transition">About</a>
+            <a href="#" class="hover:text-white transition">Portfolio</a>
+            <a href="#" class="hover:text-white transition">Contact</a>
+        </div>
+    </nav>
+
+    <header class="py-24 px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold serif mb-6 tracking-tight">Sophistication.</h1>
+        <p class="text-gray-400 text-lg max-w-xl mx-auto font-light leading-relaxed">
+            洗練された美しさと、静寂の中に宿る力強さ。日常を彩る特別なポートフォリオ・インデックス。
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="card-hover border border-gray-800 p-8 rounded-sm bg-zinc-900 flex flex-col justify-between h-64">
+                <div>
+                    <span class="text-xs gold-accent tracking-widest uppercase mb-4 block">Photography</span>
+                    <h2 class="text-2xl serif">Visual Arts</h2>
+                </div>
+                <p class="text-sm text-gray-500">光と影の調和。瞬間の美しさを捉えるプロジェクト集。</p>
+            </div>
+
+            <div class="card-hover border border-gray-800 p-8 rounded-sm bg-zinc-900 flex flex-col justify-between h-64">
+                <div>
+                    <span class="text-xs gold-accent tracking-widest uppercase mb-4 block">Design</span>
+                    <h2 class="text-2xl serif">Digital Work</h2>
+                </div>
+                <p class="text-sm text-gray-500">機能性と美しさを両立させたミニマルなUI/UXデザイン。</p>
+            </div>
+
+            <div class="card-hover border border-gray-800 p-8 rounded-sm bg-zinc-900 flex flex-col justify-between h-64">
+                <div>
+                    <span class="text-xs gold-accent tracking-widest uppercase mb-4 block">Journal</span>
+                    <h2 class="text-2xl serif">Thoughts</h2>
+                </div>
+                <p class="text-sm text-gray-500">クリエイティブなプロセスと思考を記録したログ。</p>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="bg-zinc-800/30 py-20 mt-12 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&q=80&w=800" alt="Chic Image" class="grayscale hover:grayscale-0 transition duration-500 rounded-sm">
+            </div>
+            <div class="md:w-1/2">
+                <h3 class="text-3xl serif mb-4">Quality over Quantity</h3>
+                <p class="text-gray-400 leading-relaxed mb-6">
+                    私たちは数よりも質を重視します。細部にまでこだわり、時間をかけて作り上げられたものだけが持つ、普遍的な価値を信じています。
+                </p>
+                <a href="#" class="inline-block border-b border-gold text-sm tracking-widest gold-accent pb-1 hover:text-white transition">VIEW DETAILS</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-600 text-xs tracking-widest border-t border-gray-800 mt-20">
+        <p>&copy; 2024 INDEXM PORTFOLIO. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+</body>
+</html>
